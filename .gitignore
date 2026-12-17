@@ -1,0 +1,15 @@
+# Code::Blocks / MinGW 构建产物
+bin/
+obj/
+*.depend
+*.layout
+*.exe
+*.o
+
+# 运行期数据与备份
+backup/
+student.txt
+express.txt
+
+# 实验报告文档
+实验报告.docx
